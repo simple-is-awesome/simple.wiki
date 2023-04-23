@@ -1,2 +1,2 @@
-- [Demo](https://demo.njxzc.top)
-- [Docs](https://docs.njxzc.top)
+- [Demo Website](https://demo.njxzc.top)
+- [Project Docs](https://docs.njxzc.top)
